@@ -19,13 +19,13 @@
 # print(sorted(t))
 
 
-# problem - min,max,total,avg:
+# problem-1 - min,max,total,avg:
 # marks = (85,90,80,95)
 # print(min(marks),max(marks))
 # print(sum(marks),sum(marks) / len(marks))
 
 
-# problem2 - Count and position
+# problem-2 - Count and position
 t = (3,7,3,9,3)
 print(t.count(3))
 print(t.index(9))
